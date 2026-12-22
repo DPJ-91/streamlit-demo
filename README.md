@@ -2,8 +2,12 @@
 
 > 《Python 数据采集与处理》综合实验：使用 Streamlit 构建 Web 应用，通过 GitHub 部署到 Streamlit Community Cloud。
 
-- **线上地址**：（部署完成后补充）
-- **GitHub 仓库**：（创建后补充）
+- **线上地址**：<https://dpj91-csv-dashboard.streamlit.app>
+- **GitHub 仓库**：<https://github.com/DPJ-91/streamlit-demo>
+
+## 线上效果
+
+![云端运行效果](screenshots/app_cloud.png)
 
 ## 功能
 
@@ -39,8 +43,9 @@ streamlit-demo/
 ├── requirements.txt    # 依赖清单
 ├── README.md           # 项目说明与访问地址
 ├── .gitignore          # 排除虚拟环境、缓存与密钥
-└── data/
-    └── sample.csv      # 示例数据
+├── data/
+│   └── sample.csv      # 示例数据
+└── screenshots/        # 本地与云端运行截图
 ```
 
 ## CSV 格式
