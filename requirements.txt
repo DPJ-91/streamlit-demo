@@ -1,0 +1,4 @@
+# 依赖清单：只列应用真正 import 的第三方库，标准库不写
+streamlit>=1.49
+pandas>=2.0
+numpy>=1.26
